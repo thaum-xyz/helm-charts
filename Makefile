@@ -3,7 +3,7 @@ SHELL:=/bin/bash
 # Keep in sync with .github/workflows/chart-docs.yaml -- Renovate updates
 # both from the marker below, so they move together.
 # renovate: datasource=github-releases depName=norwoodj/helm-docs extractVersion=^v(?<version>.+)$
-HELM_DOCS_VERSION:=1.15.0
+HELM_DOCS_VERSION:=1.15.1
 
 .PHONY: help
 help: ## Display help

@@ -27,7 +27,7 @@ jobs:
         continue-on-error: true
         env:
           # renovate: datasource=github-releases depName=norwoodj/helm-docs extractVersion=^v(?<version>.+)$
-          HELM_DOCS_VERSION: 1.15.0
+          HELM_DOCS_VERSION: 1.15.1
         run: |
           curl -sSL --fail \
             "https://github.com/norwoodj/helm-docs/releases/download/v${HELM_DOCS_VERSION}/helm-docs_${HELM_DOCS_VERSION}_Linux_x86_64.tar.gz" \
